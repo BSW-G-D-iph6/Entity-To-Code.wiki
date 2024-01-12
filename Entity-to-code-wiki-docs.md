@@ -1,4 +1,4 @@
-<h1>Entity to code wiki/docs</h1>
+
 
 <h2>About</h2>
 These are the main Docs for EntityToCode Functions, this module is a mathematical library for various different mathematical functions (still in production) backed by c++ (node-gyp/nan),
